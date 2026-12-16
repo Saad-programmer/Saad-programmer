@@ -76,7 +76,7 @@ int main(void) {
 <!--START_STATS-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/Public%20Repos-108-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="Public Repos"/> <img src="https://img.shields.io/badge/C%20/%20C++%20Repos-30-00599C?style=for-the-badge&labelColor=0D1117" alt="C / C++ Repos"/> <img src="https://img.shields.io/badge/Systems%20Code-51%-EC4899?style=for-the-badge&labelColor=0D1117" alt="Systems Code"/> <img src="https://img.shields.io/badge/Main%20Language-C-22C55E?style=for-the-badge&labelColor=0D1117" alt="Main Language"/> <img src="https://img.shields.io/badge/Stars-3-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Stars"/>
+<img src="https://img.shields.io/badge/Public%20Repos-109-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="Public Repos"/> <img src="https://img.shields.io/badge/C%20/%20C++%20Repos-30-00599C?style=for-the-badge&labelColor=0D1117" alt="C / C++ Repos"/> <img src="https://img.shields.io/badge/Systems%20Code-51%-EC4899?style=for-the-badge&labelColor=0D1117" alt="Systems Code"/> <img src="https://img.shields.io/badge/Main%20Language-C-22C55E?style=for-the-badge&labelColor=0D1117" alt="Main Language"/> <img src="https://img.shields.io/badge/Stars-3-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Stars"/>
 
 </div>
 <!--END_STATS-->
@@ -91,11 +91,11 @@ int main(void) {
 | Language | Repos | Share | |
 |---|---:|---:|---|
 | **C** ⚙️ | 20 | 29% | `██████████████████` |
-| **C++** ⚙️ | 10 | 15% | `█████████░░░░░░░░░` |
+| **C++** ⚙️ | 10 | 14% | `█████████░░░░░░░░░` |
 | **Assembly** ⚙️ | 2 | 3% | `██░░░░░░░░░░░░░░░░` |
 | **Makefile** ⚙️ | 2 | 3% | `██░░░░░░░░░░░░░░░░` |
 | **Go** ⚙️ | 1 | 1% | `█░░░░░░░░░░░░░░░░░` |
-| **JavaScript** | 18 | 26% | `████████████████░░` |
+| **JavaScript** | 19 | 28% | `█████████████████░` |
 | **TypeScript** | 9 | 13% | `████████░░░░░░░░░░` |
 | **PHP** | 3 | 4% | `███░░░░░░░░░░░░░░░` |
 
@@ -148,11 +148,11 @@ int main(void) {
 <!--START_RECENT-->
 | Repository | Description | Language | ⭐ | Updated |
 |---|---|---|---|---|
+| [**TOP10MUSIC_TP2**](https://github.com/Saad-programmer/TOP10MUSIC_TP2) | Application web Node.js affichant le Top 10 musical par genre via Deezer (JSON) ou iTunes (XML). Architecture en couches extensible, sans dépendance externe, prête pour Docker. | JavaScript | 0 | 2026-12-16 |
 | [**Top10Music_3provider_Local**](https://github.com/Saad-programmer/Top10Music_3provider_Local) | — | JavaScript | 0 | 2026-12-09 |
 | [**Top10Music_1provider**](https://github.com/Saad-programmer/Top10Music_1provider) | — | JavaScript | 0 | 2026-12-09 |
 | [**XPLOREback**](https://github.com/Saad-programmer/XPLOREback) | — | TypeScript | 0 | 2026-11-25 |
 | [**AtlasOS**](https://github.com/Saad-programmer/AtlasOS) | — | C ⚙️ | 0 | 2026-11-21 |
-| [**TP5-Analyse_Syntaxique**](https://github.com/Saad-programmer/TP5-Analyse_Syntaxique) | — | C ⚙️ | 0 | 2026-11-17 |
 <!--END_RECENT-->
 
 ---
