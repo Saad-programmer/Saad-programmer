@@ -76,7 +76,7 @@ int main(void) {
 <!--START_STATS-->
 <div align="center">
 
-<img src="https://img.shields.io/badge/Public%20Repos-109-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="Public Repos"/> <img src="https://img.shields.io/badge/C%20/%20C++%20Repos-30-00599C?style=for-the-badge&labelColor=0D1117" alt="C / C++ Repos"/> <img src="https://img.shields.io/badge/Systems%20Code-51%-EC4899?style=for-the-badge&labelColor=0D1117" alt="Systems Code"/> <img src="https://img.shields.io/badge/Main%20Language-C-22C55E?style=for-the-badge&labelColor=0D1117" alt="Main Language"/> <img src="https://img.shields.io/badge/Stars-3-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Stars"/>
+<img src="https://img.shields.io/badge/Public%20Repos-111-8B5CF6?style=for-the-badge&labelColor=0D1117" alt="Public Repos"/> <img src="https://img.shields.io/badge/C%20/%20C++%20Repos-32-00599C?style=for-the-badge&labelColor=0D1117" alt="C / C++ Repos"/> <img src="https://img.shields.io/badge/Systems%20Code-52%-EC4899?style=for-the-badge&labelColor=0D1117" alt="Systems Code"/> <img src="https://img.shields.io/badge/Main%20Language-C-22C55E?style=for-the-badge&labelColor=0D1117" alt="Main Language"/> <img src="https://img.shields.io/badge/Stars-3-F59E0B?style=for-the-badge&labelColor=0D1117" alt="Stars"/>
 
 </div>
 <!--END_STATS-->
@@ -90,12 +90,12 @@ int main(void) {
 <!--START_FOCUS-->
 | Language | Repos | Share | |
 |---|---:|---:|---|
-| **C** ⚙️ | 20 | 29% | `██████████████████` |
-| **C++** ⚙️ | 10 | 14% | `█████████░░░░░░░░░` |
+| **C** ⚙️ | 20 | 28% | `██████████████████` |
+| **C++** ⚙️ | 12 | 17% | `███████████░░░░░░░` |
 | **Assembly** ⚙️ | 2 | 3% | `██░░░░░░░░░░░░░░░░` |
 | **Makefile** ⚙️ | 2 | 3% | `██░░░░░░░░░░░░░░░░` |
 | **Go** ⚙️ | 1 | 1% | `█░░░░░░░░░░░░░░░░░` |
-| **JavaScript** | 19 | 28% | `█████████████████░` |
+| **JavaScript** | 19 | 27% | `█████████████████░` |
 | **TypeScript** | 9 | 13% | `████████░░░░░░░░░░` |
 | **PHP** | 3 | 4% | `███░░░░░░░░░░░░░░░` |
 
@@ -135,8 +135,8 @@ int main(void) {
 <a href="https://github.com/Saad-programmer/GTK-Bekhocha"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=GTK-Bekhocha&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="GTK-Bekhocha"/></a>
 <a href="https://github.com/Saad-programmer/GtkFunctions"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=GtkFunctions&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="GtkFunctions"/></a>
 <a href="https://github.com/Saad-programmer/GTKFinalVers"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=GTKFinalVers&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="GTKFinalVers"/></a>
-<a href="https://github.com/Saad-programmer/AtlasOS"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=AtlasOS&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="AtlasOS"/></a>
-<a href="https://github.com/Saad-programmer/TP5-Analyse_Syntaxique"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=TP5-Analyse_Syntaxique&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="TP5-Analyse_Syntaxique"/></a>
+<a href="https://github.com/Saad-programmer/Projet_Trafic_CPP"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=Projet_Trafic_CPP&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="Projet_Trafic_CPP"/></a>
+<a href="https://github.com/Saad-programmer/Projet_Capteurs_CPP"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=Projet_Capteurs_CPP&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="Projet_Capteurs_CPP"/></a>
 
 </div>
 <!--END_PROJECTS-->
@@ -148,11 +148,11 @@ int main(void) {
 <!--START_RECENT-->
 | Repository | Description | Language | ⭐ | Updated |
 |---|---|---|---|---|
+| [**Projet_Trafic_CPP**](https://github.com/Saad-programmer/Projet_Trafic_CPP) | — | C++ ⚙️ | 0 | 2026-12-21 |
+| [**Projet_Capteurs_CPP**](https://github.com/Saad-programmer/Projet_Capteurs_CPP) | — | C++ ⚙️ | 0 | 2026-12-21 |
 | [**TOP10MUSIC_TP2**](https://github.com/Saad-programmer/TOP10MUSIC_TP2) | Application web Node.js affichant le Top 10 musical par genre via Deezer (JSON) ou iTunes (XML). Architecture en couches extensible, sans dépendance externe, prête pour Docker. | JavaScript | 0 | 2026-12-16 |
 | [**Top10Music_3provider_Local**](https://github.com/Saad-programmer/Top10Music_3provider_Local) | — | JavaScript | 0 | 2026-12-09 |
 | [**Top10Music_1provider**](https://github.com/Saad-programmer/Top10Music_1provider) | — | JavaScript | 0 | 2026-12-09 |
-| [**XPLOREback**](https://github.com/Saad-programmer/XPLOREback) | — | TypeScript | 0 | 2026-11-25 |
-| [**AtlasOS**](https://github.com/Saad-programmer/AtlasOS) | — | C ⚙️ | 0 | 2026-11-21 |
 <!--END_RECENT-->
 
 ---
