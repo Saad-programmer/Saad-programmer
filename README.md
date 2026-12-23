@@ -163,7 +163,6 @@ int main(void) {
 - ⬆️ Pushed 1+ commit(s) to [Saad-programmer/Projet_Trafic_CPP](https://github.com/Saad-programmer/Projet_Trafic_CPP) · `2026-12-21`
 - ⬆️ Pushed 1+ commit(s) to [Saad-programmer/Top10Music_1provider](https://github.com/Saad-programmer/Top10Music_1provider) · `2026-12-09`
 - ⬆️ Pushed 1+ commit(s) to [Saad-programmer/AtlasOS](https://github.com/Saad-programmer/AtlasOS) · `2026-11-21`
-- ⬆️ Pushed 1+ commit(s) to [Saad-programmer/AtlasOS](https://github.com/Saad-programmer/AtlasOS) · `2026-11-20`
 <!--END_ACTIVITY-->
 
 ---
