@@ -135,8 +135,8 @@ int main(void) {
 <a href="https://github.com/Saad-programmer/GTK-Bekhocha"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=GTK-Bekhocha&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="GTK-Bekhocha"/></a>
 <a href="https://github.com/Saad-programmer/GtkFunctions"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=GtkFunctions&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="GtkFunctions"/></a>
 <a href="https://github.com/Saad-programmer/GTKFinalVers"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=GTKFinalVers&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="GTKFinalVers"/></a>
+<a href="https://github.com/Saad-programmer/AtlasOS"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=AtlasOS&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="AtlasOS"/></a>
 <a href="https://github.com/Saad-programmer/Projet_Trafic_CPP"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=Projet_Trafic_CPP&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="Projet_Trafic_CPP"/></a>
-<a href="https://github.com/Saad-programmer/Projet_Capteurs_CPP"><img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Saad-programmer&repo=Projet_Capteurs_CPP&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=EC4899" alt="Projet_Capteurs_CPP"/></a>
 
 </div>
 <!--END_PROJECTS-->
@@ -148,11 +148,11 @@ int main(void) {
 <!--START_RECENT-->
 | Repository | Description | Language | ⭐ | Updated |
 |---|---|---|---|---|
+| [**AtlasOS**](https://github.com/Saad-programmer/AtlasOS) | — | C ⚙️ | 0 | 2026-12-27 |
 | [**Projet_Trafic_CPP**](https://github.com/Saad-programmer/Projet_Trafic_CPP) | — | C++ ⚙️ | 0 | 2026-12-21 |
 | [**Projet_Capteurs_CPP**](https://github.com/Saad-programmer/Projet_Capteurs_CPP) | — | C++ ⚙️ | 0 | 2026-12-21 |
 | [**TOP10MUSIC_TP2**](https://github.com/Saad-programmer/TOP10MUSIC_TP2) | Application web Node.js affichant le Top 10 musical par genre via Deezer (JSON) ou iTunes (XML). Architecture en couches extensible, sans dépendance externe, prête pour Docker. | JavaScript | 0 | 2026-12-16 |
 | [**Top10Music_3provider_Local**](https://github.com/Saad-programmer/Top10Music_3provider_Local) | — | JavaScript | 0 | 2026-12-09 |
-| [**Top10Music_1provider**](https://github.com/Saad-programmer/Top10Music_1provider) | — | JavaScript | 0 | 2026-12-09 |
 <!--END_RECENT-->
 
 ---
